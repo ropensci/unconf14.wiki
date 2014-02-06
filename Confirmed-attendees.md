@@ -7,5 +7,5 @@ Confirmed list of participants so far.
 * Hadley Wickham (RStudio)
 * Gavin Simpson (U. Calgary)
 * Carlos Scheidegger (AT&T Labs)
-* Ramnath Vaidyanathan (U. Toronto)
+* Ramnath Vaidyanathan (McGill)
 * Danielle Traphagen (UC Berkeley)
