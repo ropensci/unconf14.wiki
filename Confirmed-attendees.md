@@ -9,3 +9,4 @@ Confirmed list of participants so far.
 * [Carlos Scheidegger](http://cscheid.net/) (AT&T Labs) [cscheid](https://github.com/cscheid)
 * Ramnath Vaidyanathan (McGill) [@ramnathv](https://github.com/ramnathv)
 * Danielle Traphagen (UC Berkeley)
+* Max Ogden [@maxogden](http://github.com/maxogden)
