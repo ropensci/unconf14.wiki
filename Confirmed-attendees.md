@@ -10,3 +10,4 @@ Confirmed list of participants so far.
 * Ramnath Vaidyanathan (McGill) [@ramnathv](https://github.com/ramnathv)
 * Danielle Traphagen (UC Berkeley)
 * Max Ogden [@maxogden](http://github.com/maxogden)
+* Winston Chang [@wch](https://github.com/wch)
