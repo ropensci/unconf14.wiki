@@ -12,3 +12,4 @@ Confirmed list of participants so far.
 * Max Ogden [Dat](http://dat-data.com/) [@maxogden](http://github.com/maxogden)
 * Winston Chang (Rstudio) [@wch](https://github.com/wch)
 * Erin Ledell
+* [Jessica Lord](http://jlord.us/) [@jlord](https://github.com/jlord)
