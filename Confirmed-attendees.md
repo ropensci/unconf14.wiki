@@ -11,5 +11,5 @@ Confirmed list of participants so far.
 * Danielle Traphagen (UC Berkeley)
 * Max Ogden [Dat](http://dat-data.com/) [@maxogden](http://github.com/maxogden)
 * Winston Chang (Rstudio) [@wch](https://github.com/wch)
-* Erin Ledell
+* Erin LeDell (UC Berkeley)  [@ledell](https://github.com/ledell)
 * [Jessica Lord](http://jlord.us/) (GitHub) [@jlord](https://github.com/jlord)
