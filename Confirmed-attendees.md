@@ -8,9 +8,15 @@ Confirmed list of participants so far.
 * [Gavin Simpson](http://www.fromthebottomoftheheap.net/) (U. Calgary) [@gavinsimpson](https://github.com/gavinsimpson)
 * [Carlos Scheidegger](http://cscheid.net/) (AT&T Labs) [cscheid](https://github.com/cscheid)
 * [Ramnath Vaidyanathan](https://github.com/ramnathv) (McGill) [@ramnathv](https://github.com/ramnathv)
-* Danielle Traphagen (UC Berkeley)
+* Danielle Traphagen (UC Berkeley) [@Dtrap](https://github.com/Dtrap)  
 * [Max Ogden](http://maxogden.com/) - [Dat](http://dat-data.com/) [@maxogden](http://github.com/maxogden)
 * Winston Chang (Rstudio) [@wch](https://github.com/wch)
 * [Erin LeDell](http://www.stat.berkeley.edu/~ledell/) (UC Berkeley)  [@ledell](https://github.com/ledell)
 * [Jessica Lord](http://jlord.us/) (GitHub) [@jlord](https://github.com/jlord)
 * [Gabriela de Queiroz](https://twitter.com/gdequeiroz), (R-ladies, Alpine Data Labs) [@gdequeiroz](https://github.com/gdequeiroz)
+
+**Remote participants**
+
+* Jeff Hollister EPA  
+
+
