@@ -18,6 +18,6 @@ Confirmed list of participants so far.
 
 **Remote participants**
 
-* Jeff Hollister EPA  
+* [Jeff Hollister](http://jwhollister.com) (EPA) [@jhollist](http://github.com/jhollist)  
 
 
