@@ -14,7 +14,7 @@ Confirmed list of participants so far.
 * [Erin LeDell](http://www.stat.berkeley.edu/~ledell/) (UC Berkeley)  [@ledell](https://github.com/ledell)
 * [Jessica Lord](http://jlord.us/) (GitHub) [@jlord](https://github.com/jlord)
 * [Gabriela de Queiroz](https://twitter.com/gdequeiroz), (R-ladies, Alpine Data Labs) [@gdequeiroz](https://github.com/gdequeiroz)
-* [Martin Fenner](https://github.com/mfenner) (PLOS)
+* [Martin Fenner](https://github.com/mfenner) (PLOS) [@mfenner](https://github.com/mfenner)
 
 **Remote participants**
 
