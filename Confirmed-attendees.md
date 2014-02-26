@@ -16,6 +16,7 @@ Confirmed list of participants so far.
 * [Gabriela de Queiroz](https://twitter.com/gdequeiroz), (R-ladies, Alpine Data Labs) [@gdequeiroz](https://github.com/gdequeiroz)
 * [Martin Fenner](https://github.com/mfenner) (PLOS) [@mfenner](https://github.com/mfenner)
 * Lindsay Cade (UCSF) [@cadeparade](https://github.com/cadeParade)   
+* [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
 
 **Remote participants**
 
