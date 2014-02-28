@@ -9,7 +9,7 @@
 
 * GitHub is also a short walk from the hotel 
 
-![Hotel-to-Github](http://i.imgur.com/9qOoeMF)
+![Hotel-to-Github](http://i.imgur.com/9qOoeMF.png)
 ##
 
 ## Bike parking for local folks
