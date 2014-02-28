@@ -15,7 +15,7 @@
 ## Bike parking for local folks
 
 For bike commuters there is bike storage at GitHub HQ!
-Super easy to reach the new location from Montgomery street Bart-
-1. exit towards 2nd street
-2. Left on 2nd
-3. Left on Brannan
+Super easy to reach the new location from Montgomery street Bart  
+1. exit towards 2nd street  
+2. Left on 2nd  
+3. Left on Brannan  
