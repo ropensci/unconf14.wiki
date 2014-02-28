@@ -22,4 +22,4 @@ Confirmed list of participants so far.
 **Remote participants**
 
 * [Jeff Hollister](http://jwhollister.com) (EPA) [@jhollist](http://github.com/jhollist)  
-* [Eduard Szöcs](http://edild.github.io/) (University of Koblenz-Landau)
+* [Eduard Szöcs](http://edild.github.io/) (University of Koblenz-Landau) [@EDiLD](https://github.com/EDiLD)
