@@ -1,16 +1,15 @@
-
 ## Directions from SFO to hotel
 
 * Take any BART train from SFO and get off at Powell Street.
 * From here, it's a short walk to the hotel
 
-[Imgur](http://i.imgur.com/iqSW41O.png)
+![SFO to hotel](http://i.imgur.com/iqSW41O.png)
 
 ## Directions from the hotel to GitHub
 
 * GitHub is also a short walk from the hotel 
 
-[Imgur](http://i.imgur.com/9qOoeMF)
+![Hotel-to-Github](http://i.imgur.com/9qOoeMF)
 ##
 
 ## Bike parking for local folks
