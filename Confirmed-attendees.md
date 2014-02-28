@@ -18,7 +18,7 @@ Confirmed list of participants so far.
 * Lindsay Cade (UCSF) [@cadeparade](https://github.com/cadeParade)   
 * [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
 * [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
-* Ian A. Muñoz (SESYNC), [@ianamunoz] (https://github.com/ianamunoz)
+* Ian A. Muñoz [(SESYNC)](http://www.sesync.org/), [@ianamunoz] (https://github.com/ianamunoz)
 
 **Remote participants**
 
