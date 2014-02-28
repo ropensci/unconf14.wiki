@@ -17,9 +17,9 @@ Confirmed list of participants so far.
 * [Martin Fenner](https://github.com/mfenner) (PLOS) [@mfenner](https://github.com/mfenner)
 * Lindsay Cade (UCSF) [@cadeparade](https://github.com/cadeParade)   
 * [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
+* [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
 
 **Remote participants**
 
 * [Jeff Hollister](http://jwhollister.com) (EPA) [@jhollist](http://github.com/jhollist)  
-
 
