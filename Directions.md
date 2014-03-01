@@ -7,9 +7,10 @@
 
 ## Directions from the hotel to GitHub
 
-* GitHub is also a short walk from the hotel 
+* GitHub is also a short walk (275 Brannan Street, San Francisco, CA) from the hotel 
 
-![Hotel-to-Github](http://i.imgur.com/9qOoeMF.png)
+![Hotel-to-Github](http://i.imgur.com/QgMyMtC.png)
+
 ##
 
 ## Bike parking for local folks
