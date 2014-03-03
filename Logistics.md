@@ -17,7 +17,7 @@ For most folks that  need hotels, we've made arrangements at the Intercontinenta
 
 __Directions__  
 
-See [directions page](Directions.md) for more info on how to get from airport to hotel and to GitHub.
+See [directions page](https://github.com/ropensci/hackathon/wiki/Directions) for more info on how to get from airport to hotel and to GitHub.
 
 __Food preferences__  
 
