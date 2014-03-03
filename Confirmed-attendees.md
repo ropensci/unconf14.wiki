@@ -20,6 +20,7 @@ Confirmed list of participants so far.
 * [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
 * Ian A. Muñoz [(SESYNC)](http://www.sesync.org/), [@ianamunoz] (https://github.com/ianamunoz)
 * [Carson Sievert](http://cpsievert.github.io/) [@cpsievert](https://github.com/cpsievert)
+* [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 
 **Remote participants**
 
