@@ -7,11 +7,11 @@
 * Food preferences
 * Code of conduct
 
-__Flights__
+__Travel__
 
 Out of towners should have received their flight confirmations by now. If not please drop [@karthik](https://github.com/karthik) a note.
 
-__Travel__    
+__Hotels__    
 
 For most folks that  need hotels, we've made arrangements at the Intercontinental hotel ([888 Howard St, San Francisco, CA 94103](https://maps.google.com/maps?q=888+Howard+St,+San+Francisco,+CA+94103&ie=UTF-8&hq=&hnear=0x80858086da575917:0x3adad3efc447cfbe,888+Howard+St,+San+Francisco,+CA+94103&gl=us&ei=yt8UU_HjNMHwoATD-4GgDg&ved=0CD8Q8gEwAg), (415) 616-6500). 
 
