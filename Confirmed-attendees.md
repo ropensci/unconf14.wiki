@@ -21,6 +21,7 @@ Confirmed list of participants so far.
 * Ian A. Muñoz [(SESYNC)](http://www.sesync.org/), [@ianamunoz] (https://github.com/ianamunoz)
 * [Carson Sievert](http://cpsievert.github.io/) [@cpsievert](https://github.com/cpsievert)
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
+* [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) [@AmeliaMN](https://github.com/AmeliaMN)
 
 **Remote participants**
 
