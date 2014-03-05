@@ -19,7 +19,7 @@ Confirmed list of participants so far.
 * [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
 * [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
 * Ian A. Muñoz [(SESYNC)](http://www.sesync.org/), [@ianamunoz] (https://github.com/ianamunoz)
-* [Carson Sievert](http://cpsievert.github.io/) [@cpsievert](https://github.com/cpsievert)
+* [Carson Sievert](http://cpsievert.github.io/) (Iowa State) [@cpsievert](https://github.com/cpsievert)
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
 
