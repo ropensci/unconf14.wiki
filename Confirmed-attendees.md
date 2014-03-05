@@ -17,11 +17,13 @@ Confirmed list of participants so far.
 * [Martin Fenner](https://github.com/mfenner) (PLOS) [@mfenner](https://github.com/mfenner)
 * Lindsay Cade (UCSF) [@cadeparade](https://github.com/cadeParade)   
 * [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
+* [Ciera Martinez](http://cierareports.org/), (UC Davis) [@iamciera](https://github.com/iamciera)
 * [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
 * Ian A. Muñoz [(SESYNC)](http://www.sesync.org/), [@ianamunoz] (https://github.com/ianamunoz)
 * [Carson Sievert](http://cpsievert.github.io/) (Iowa State) [@cpsievert](https://github.com/cpsievert)
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
+
 
 **Remote participants**
 
