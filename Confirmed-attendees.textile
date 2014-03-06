@@ -1,4 +1,4 @@
-Confirmed list of participants so far.
+Confirmed list of participants.
 
 * [Karthik Ram](http://inundata.org/), (rOpenSci, UC Berkeley) [@karthik](https://github.com/karthik)
 * [Scott Chamberlain](http://scottchamberlain.info/) (rOpenSci, Simon Fraser U.) [@sckott](https://github.com/sckott)
