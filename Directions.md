@@ -11,7 +11,15 @@
 
 ![Hotel-to-Github](http://i.imgur.com/QgMyMtC.png)
 
-##
+## This is the building you are looking for:
+
+*Brannan Street Entrance: If this is locked head around the corner to the Colin P. Kelley Street Entrance
+
+![Brannan Street Entrance](http://i.imgur.com/A2gI9T0.jpg)
+
+*Colin P. Kelley Street Entrance:
+
+![Colin P Kelly Entrance](http://imgur.com/A2gI9T0,3V2nIJn#1)
 
 ## Bike parking for local folks
 
