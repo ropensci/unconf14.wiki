@@ -23,7 +23,7 @@ Confirmed list of participants so far.
 * [Carson Sievert](http://cpsievert.github.io/) (Iowa State) [@cpsievert](https://github.com/cpsievert)
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
-
+* JJ Allaire [(RStudio)](http://www.rstudio.com/) [@jjallaire](https://github.com/jjallaire)
 
 **Remote participants**
 
