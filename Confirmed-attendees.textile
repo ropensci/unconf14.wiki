@@ -24,6 +24,7 @@ Confirmed list of participants.
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
 * JJ Allaire [(RStudio)](http://www.rstudio.com/) [@jjallaire](https://github.com/jjallaire)
+* [Jeroen Ooms](http://jeroenooms.github.io) UCLA Statistics [@jeroenooms](https://github.com/jeroenooms)
 
 **Remote participants**
 
