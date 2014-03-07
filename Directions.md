@@ -13,7 +13,7 @@
 
 ## This is the building you are looking for:
 
-*Brannan Street Entrance: If this is locked head around the corner to the Colin P. Kelley Street Entrance
+*Brannan Street Entrance: If this is locked head around the corner to the Colin P. Kelly Street Entrance
 
 ![Brannan Street Entrance](http://i.imgur.com/A2gI9T0.jpg)
 
@@ -25,6 +25,6 @@
 
 For bike commuters there is bike storage at GitHub HQ!
 Super easy to reach the new location from Montgomery street Bart  
-1. exit towards 2nd street  
+1. Exit towards 2nd street  
 2. Left on 2nd  
 3. Left on Brannan  
