@@ -5,9 +5,11 @@
 
 ![SFO to hotel](http://i.imgur.com/iqSW41O.png)
 
-## GitHub HQ Addresses: (both refer to the building but two different entrances)
+## GitHub HQ Addresses: 
+(both refer to the building but two different entrances)
 
 *275 Brannan Street, San Francisco, CA (bike storage here, employee entrance)
+
 *88 Colin P. Kelly Street, San Francisco, CA (main entrance) 
 
 ## Directions from the hotel to GitHub
