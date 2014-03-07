@@ -25,6 +25,7 @@ Confirmed list of participants.
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
 * JJ Allaire [(RStudio)](http://www.rstudio.com/) [@jjallaire](https://github.com/jjallaire)
 * [Jeroen Ooms](http://jeroenooms.github.io) (UCLA) [@jeroenooms](https://github.com/jeroenooms)
+* [Hilary Parker](http://hilaryparker.com/) (Etsy) [@hilaryparker](https://github.com/hilaryparker)
 
 **Remote participants**
 
