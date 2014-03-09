@@ -27,6 +27,7 @@ Confirmed list of participants.
 * [Jeroen Ooms](http://jeroenooms.github.io) (UCLA) [@jeroenooms](https://github.com/jeroenooms)
 * [Hilary Parker](http://hilaryparker.com/) (Etsy) [@hilaryparker](https://github.com/hilaryparker)
 * [Alyssa Frazee](http://alyssafrazee.com/) (Johns Hopkins) [@alyssafrazee](https://github.com/alyssafrazee)
+* [Dave Harris](http://davharris.github.io) (UC Davis) [@davharris](https://github.com/davharris)
 
 **Remote participants**
 
