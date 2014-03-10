@@ -20,11 +20,11 @@
 
 ## This is the building you are looking for:
 
-*Brannan Street Entrance: This is where the bike storage is. It will likely be locked, so try to wave down a security guard inside. If all else fails head around the corner to the main entrance- the Colin P. Kelly Street Entrance
+* Brannan Street Entrance: This is where the bike storage is. It will likely be locked, so try to wave down a security guard inside. If all else fails head around the corner to the main entrance- the Colin P. Kelly Street Entrance
 
 ![Brannan Street Entrance](http://i.imgur.com/A2gI9T0.jpg)
 
-*Colin P. Kelly Street Entrance:
+* Colin P. Kelly Street Entrance:
 
 ![Colin P Kelly Entrance](http://i.imgur.com/3V2nIJn.jpg)
 
