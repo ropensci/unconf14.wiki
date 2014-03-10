@@ -28,6 +28,7 @@ Confirmed list of participants.
 * [Hilary Parker](http://hilaryparker.com/) (Etsy) [@hilaryparker](https://github.com/hilaryparker)
 * [Alyssa Frazee](http://alyssafrazee.com/) (Johns Hopkins) [@alyssafrazee](https://github.com/alyssafrazee)
 * [Dave Harris](http://davharris.github.io) (UC Davis) [@davharris](https://github.com/davharris)
+* [Arielle Johnson](http://twitter.com/ariellejjohnson/) (UC Davis)[@ariellejohnson](https://github.com/ariellejohnson)
 
 **Remote participants**
 
