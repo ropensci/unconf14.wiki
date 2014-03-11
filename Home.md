@@ -2,5 +2,5 @@ Welcome to the rOpenSci hackathon wiki
 
 TOC
 
-[Confirmed attendees](Confirmed-attendees.md)  
-[Logistics](Logistics.md)  
+[Confirmed attendees](https://github.com/ropensci/hackathon/wiki/Confirmed-attendees)  
+[Logistics](https://github.com/ropensci/hackathon-logistics)  
