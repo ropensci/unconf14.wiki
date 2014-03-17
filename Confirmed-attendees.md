@@ -5,7 +5,7 @@ Confirmed list of participants.
 * [Carl Boettiger](http://carlboettiger.info/) (rOpenSci, UC Santa Cruz) [@cboettig](https://github.com/cboettig)
 * [Ted Hart](http://emhart.info/) (rOpenSci, Neon Inc.) [@emhart](https://github.com/emhart)
 * [Hadley Wickham](http://had.co.nz/) (RStudio) [@hadley](https://github.com/hadley)
-* [Gavin Simpson](http://www.fromthebottomoftheheap.net/) (U. Calgary) [@gavinsimpson](https://github.com/gavinsimpson)
+* [Gavin Simpson](http://www.fromthebottomoftheheap.net/) (U. Regina) [@gavinsimpson](https://github.com/gavinsimpson)
 * [Carlos Scheidegger](http://cscheid.net/) (AT&T Labs) [cscheid](https://github.com/cscheid)
 * [Ramnath Vaidyanathan](https://github.com/ramnathv) (McGill) [@ramnathv](https://github.com/ramnathv)
 * [Danielle Traphagen] (https://github.com/dtrap) (UC Berkeley) [@Dtrap](https://github.com/Dtrap)  
