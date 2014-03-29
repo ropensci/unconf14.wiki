@@ -38,3 +38,4 @@ Confirmed list of participants.
 * [Jeff Hollister](http://jwhollister.com) (EPA) [@jhollist](http://github.com/jhollist)  
 * [Eduard Szöcs](http://edild.github.io/) (University of Koblenz-Landau) [@EDiLD](https://github.com/EDiLD)
 * [Jure Triglav](http://juretriglav.si/) (@ScienceToolbox) [@jure](https://github.com/jure)
+* [Stefan Widgren](https://github.com/stewid) (National Veterinary Institute, Sweden) [@stewid](https://github.com/stewid)
