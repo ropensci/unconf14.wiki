@@ -31,7 +31,7 @@ Confirmed list of participants.
 * [Dave Harris](http://davharris.github.io) (UC Davis) [@davharris](https://github.com/davharris)
 * [Arielle Johnson](http://twitter.com/ariellejjohnson/) (UC Davis)[@ariellejohnson](https://github.com/ariellejohnson)
 * [Matt Davis](http://penandpants.com) (Synthicity) [@jiffyclub](https://github.com/jiffyclub)  
-* [Rob Story](http://wrobstory.github.io/) (DataPad)  
+* [Rob Story](http://wrobstory.github.io/) (DataPad)  [@wrobstory](https://github.com/wrobstory)
 * [Jay Mollica](https://github.com/jaymollica) (California Academy of Sciences)  
 * [Oliver Keyes](http://blog.ironholds.org/) (Wikimedia Foundation)
 
