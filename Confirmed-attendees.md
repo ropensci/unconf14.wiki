@@ -10,6 +10,7 @@ Confirmed list of participants.
 * [Ramnath Vaidyanathan](https://github.com/ramnathv) (McGill) [@ramnathv](https://github.com/ramnathv)
 * [Danielle Traphagen] (https://github.com/dtrap) (UC Berkeley) [@Dtrap](https://github.com/Dtrap)  
 * [Max Ogden](http://maxogden.com/) - [Dat](http://dat-data.com/) [@maxogden](http://github.com/maxogden)
+* [Juan Benet](http://juan.benet.ai/) - [Dat](http://dat-data.com/), [DataDex](http://datadex.io) [@jbenet](http://github.com/jbenet)
 * Winston Chang (Rstudio) [@wch](https://github.com/wch)
 * [Erin LeDell](http://www.stat.berkeley.edu/~ledell/) (UC Berkeley)  [@ledell](https://github.com/ledell)
 * [Jessica Lord](http://jlord.us/) (GitHub) [@jlord](https://github.com/jlord)
