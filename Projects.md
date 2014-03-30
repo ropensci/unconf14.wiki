@@ -29,6 +29,6 @@ _rMaps is an R package to create, customize and publish interactive maps from R.
 
 * __API Status Dashboard__
 
-See discussion in issue [#3](https://github.com/ropensci/hackathon/issues/3)
+    See discussion in issue [#3](https://github.com/ropensci/hackathon/issues/3)
 
-We work with a lot of web APIs in ropensci. It would be great for us, and for our users, to have a one stop website to see status of all APIs we work with. There are a lot of options here in terms of frameworks (e.g., Dashing), and languages (dogfood our code in R, or use Ruby, JS, etc.). 
+    We work with a lot of web APIs in ropensci. It would be great for us, and for our users, to have a one stop website to see status of all APIs we work with. There are a lot of options here in terms of frameworks (e.g., Dashing), and languages (dogfood our code in R, or use Ruby, JS, etc.). 
