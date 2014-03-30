@@ -40,3 +40,10 @@ _rMaps is an R package to create, customize and publish interactive maps from R.
   - What steps can we take to minimize the chance of our package ceasing to operate as before (ideas from @hadley particularly on the REST end). This is discussed in issue [#23](https://github.com/ropensci/hackathon/issues/23)
   - What mechanisms can we put in place to detect and minimize changes in our own package API/function namespace that might break downstream compatibility?  What is our procedure when such changes are necessary? (e.g. [semantic versioning](http://semver.org/) indicates that a change to the major number of the package breaks backwards compatibility; meanwhile some CRAN packages instead set the precedent of releasing a new package, e.g. `reshape` vs `reshape2`.  Is it sufficient to do the latter only when we have reverse dependencies (e.g. dismissing non-CRAN packages / user code)?
   - Do we ever want to move to a versioned release of an ropensci suite?  (see @jeroenooms proposal)
+
+
+* __Caching data__
+
+    See discussion in issue [#21](https://github.com/ropensci/hackathon/issues/21)
+
+    I am not sure if we can solve this issue in two days, but it would be great to at least talk about this issue and see if we can't come up with some consensus on what some good approaches would be to the various use cases for data caching. There are already a few options on the R side (e.g. `knitr` caching, or `mocker` something like https://github.com/ropensci/mocker). But we could also think about web caching. @mbjones brought up some good things to think about here https://github.com/ropensci/hackathon/issues/21#issuecomment-38932220
