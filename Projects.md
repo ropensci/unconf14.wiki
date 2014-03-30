@@ -32,3 +32,11 @@ _rMaps is an R package to create, customize and publish interactive maps from R.
     See discussion in issue [#3](https://github.com/ropensci/hackathon/issues/3)
 
     We work with a lot of web APIs in ropensci. It would be great for us, and for our users, to have a one stop website to see status of all APIs we work with. There are a lot of options here in terms of frameworks (e.g., Dashing), and languages (dogfood our code in R, or use Ruby, JS, etc.). 
+
+* __Sustainable Software__
+
+  This project is discussed at some length in issue [19](https://github.com/ropensci/hackathon/issues/19).  The discussion highlights larger issues with R's core design and CRAN's policies regarding package dependencies. While we won't seek to solve the problem for all of CRAN, this group could outline and implement best practices in our own software ecosystem of ropensci packages.  This is particularly important for us as many of our packages depend on each-other (and on a core set of other packages like `httr`, `XML`, etc), as well as on the interfaces provided from the RESTful API's they access.  Changes in either of these dependencies, as well as any changes we introduce to the packages themselves, could thus easily ripple through our ecosystem, breaking older tutorials, user code, or even our other packages.  
+
+  - What steps can we take to minimize the chance of our package ceasing to operate as before (ideas from @hadley particularly on the REST end)
+  - What mechanisms can we put in place to detect and minimize changes in our own package API/function namespace that might break downstream compatibility?  What is our procedure when such changes are necessary? (e.g. [semantic versioning](http://semver.org/) indicates that a change to the major number of the package breaks backwards compatibility; meanwhile some CRAN packages instead set the precedent of releasing a new package, e.g. `reshape` vs `reshape2`.  Is it sufficient to do the latter only when we have reverse dependencies (e.g. dismissing non-CRAN packages / user code)?
+  - Do we ever want to move to a versioned release of an ropensci suite?  (see @jeroenooms proposal)
