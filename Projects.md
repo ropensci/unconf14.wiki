@@ -12,3 +12,18 @@ _rMaps is an R package to create, customize and publish interactive maps from R.
   2. Consolidate map data formats that R users typically work with.
   3. Identify javascript mapping libraries that provide needed mapping functionality.
   4. Write simple functions in rMaps that allow users to create and customize interactive maps using a syntax interface that is not far from how they would do static maps.
+
+
+* __Interoperabilty of data formats from rOpenSci Packages__
+
+See discussion in Issue [#20](https://github.com/ropensci/hackathon/issues/20)
+
+Possible goals 
+
+- [ ] Identify standard data schema for serializing relevant data that can be interpreted between packages. (Metadata standards such as [EML], [OAI-ORE], common relevant ontologies [Dublin Core], [Darwin Core], ...)
+- [ ] Identify ropensci packages accessing related data but returning that data in different formats (literature packages, spocc-associated packages, etc) 
+- [ ] Create worked example of code to support automated data integration through serializing data sources into a common standard and then performing the integration step based on the standard. 
+- [ ] A simple first example could be citations to data.  Almost all packages access things a researcher might want to cite, and standard, portable schema for citations are common (e.g. R's native `bibentry` class can already read and write into the decades-old standard `bibtex`; we also have support for reading this information in more modern standards such as crossref and datacite schema, and Dublin core / OAI-PMH).  
+
+
+
