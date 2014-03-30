@@ -16,14 +16,14 @@ _rMaps is an R package to create, customize and publish interactive maps from R.
 
 * __Interoperabilty of data formats from rOpenSci Packages__
 
-See discussion in Issue [#20](https://github.com/ropensci/hackathon/issues/20)
+  See discussion in Issue [#20](https://github.com/ropensci/hackathon/issues/20)
 
-Possible goals 
+  _Possible goals_
 
-- [ ] Identify standard data schema for serializing relevant data that can be interpreted between packages. (Metadata standards such as [EML], [OAI-ORE], common relevant ontologies [Dublin Core], [Darwin Core], ...)
-- [ ] Identify ropensci packages accessing related data but returning that data in different formats (literature packages, spocc-associated packages, etc) 
-- [ ] Create worked example of code to support automated data integration through serializing data sources into a common standard and then performing the integration step based on the standard. 
-- [ ] A simple first example could be citations to data.  Almost all packages access things a researcher might want to cite, and standard, portable schema for citations are common (e.g. R's native `bibentry` class can already read and write into the decades-old standard `bibtex`; we also have support for reading this information in more modern standards such as crossref and datacite schema, and Dublin core / OAI-PMH).  
+  - Identify standard data schema for serializing relevant data that can be interpreted between packages. (Metadata standards such as [EML], [OAI-ORE], common relevant ontologies [Dublin Core], [Darwin Core], ...)
+  - Identify ropensci packages accessing related data but returning that data in different formats (literature packages, spocc-associated packages, etc) 
+  - Create worked example of code to support automated data integration through serializing data sources into a common  standard and then performing the integration step based on the standard. 
+  - A simple first example could be citations to data.  Almost all packages access things a researcher might want to cite, and standard, portable schema for citations are common (e.g. R's native `bibentry` class can already read and write into the decades-old standard `bibtex`; we also have support for reading this information in more modern standards such as crossref and datacite schema, and Dublin core / OAI-PMH).  
 
 
 
