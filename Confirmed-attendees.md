@@ -33,6 +33,7 @@ Confirmed list of participants.
 * [Matt Davis](http://penandpants.com) (Synthicity) [@jiffyclub](https://github.com/jiffyclub)  
 * [Rob Story](http://wrobstory.github.io/) (DataPad)  
 * [Jay Mollica](https://github.com/jaymollica) (California Academy of Sciences)  
+* [Oliver Keyes](http://blog.ironholds.org/) (Wikimedia Foundation)
 
 **Remote participants**
 
