@@ -39,3 +39,4 @@ Confirmed list of participants.
 * [Eduard Szöcs](http://edild.github.io/) (University of Koblenz-Landau) [@EDiLD](https://github.com/EDiLD)
 * [Jure Triglav](http://juretriglav.si/) (@ScienceToolbox) [@jure](https://github.com/jure)
 * [Stefan Widgren](https://github.com/stewid) (National Veterinary Institute, Sweden) [@stewid](https://github.com/stewid)
+* [Ben Marwick](http://faculty.washington.edu/bmarwick) (U. Washington) [@benmarwick](https://github.com/benmarwick)
