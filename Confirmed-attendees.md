@@ -16,7 +16,6 @@ Confirmed list of participants.
 * [Jessica Lord](http://jlord.us/) (GitHub) [@jlord](https://github.com/jlord)
 * [Gabriela de Queiroz](https://twitter.com/gdequeiroz), (R-ladies, Alpine Data Labs) [@gdequeiroz](https://github.com/gdequeiroz)
 * [Martin Fenner](https://github.com/mfenner) (PLOS) [@mfenner](https://github.com/mfenner)
-* Lindsay Cade (UCSF) [@cadeparade](https://github.com/cadeParade)   
 * [Anya Bida](http://www.linkedin.com/in/anyabida), (Independent) [@AnyaB](https://github.com/AnyaB)
 * [Ciera Martinez](http://cierareports.org/), (UC Davis) [@iamciera](https://github.com/iamciera)
 * [Sam Zeitlin] (http://samzeitlin.com), [@szeitlin] (https://github.com/szeitlin)
@@ -24,7 +23,6 @@ Confirmed list of participants.
 * [Carson Sievert](http://cpsievert.github.io/) (Iowa State) [@cpsievert](https://github.com/cpsievert)
 * [Thomas Kluyver](https://github.com/takluyver/) (IPython, UC Berkeley)
 * [Amelia McNamara](http://www.stat.ucla.edu/~amelia.mcnamara/) (UCLA) [@AmeliaMN](https://github.com/AmeliaMN)
-* JJ Allaire [(RStudio)](http://www.rstudio.com/) [@jjallaire](https://github.com/jjallaire)
 * [Jeroen Ooms](http://jeroenooms.github.io) (UCLA) [@jeroenooms](https://github.com/jeroenooms)
 * [Hilary Parker](http://hilaryparker.com/) (Etsy) [@hilaryparker](https://github.com/hilaryparker)
 * [Alyssa Frazee](http://alyssafrazee.com/) (Johns Hopkins) [@alyssafrazee](https://github.com/alyssafrazee)
@@ -32,7 +30,6 @@ Confirmed list of participants.
 * [Matt Davis](http://penandpants.com) (Synthicity) [@jiffyclub](https://github.com/jiffyclub)  
 * [Rob Story](http://wrobstory.github.io/) (DataPad)  [@wrobstory](https://github.com/wrobstory)
 * [Jay Mollica](https://github.com/jaymollica) (California Academy of Sciences)  
-* [Oliver Keyes](http://blog.ironholds.org/) (Wikimedia Foundation)
 
 **Remote participants**
 
