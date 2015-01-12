@@ -6,11 +6,11 @@
 
 __Travel__
 
-Out of towners should have received their flight confirmations by now. If not please drop [@karthik](https://github.com/karthik) a note.
+To be announced
 
 __Hotels__    
 
-For everyone that requested hotels you now have a reservation at the __Intercontinental hotel__ ([888 Howard St, San Francisco, CA 94103](https://maps.google.com/maps?q=888+Howard+St,+San+Francisco,+CA+94103&ie=UTF-8&hq=&hnear=0x80858086da575917:0x3adad3efc447cfbe,888+Howard+St,+San+Francisco,+CA+94103&gl=us&ei=yt8UU_HjNMHwoATD-4GgDg&ved=0CD8Q8gEwAg), (415) 616-6500). If you have any questions please drop [@karthik](https://github.com/karthik) a note.
+To be announced
 
 __Directions__  
 
@@ -18,7 +18,7 @@ See [directions page](https://github.com/ropensci/hackathon/wiki/Directions) for
 
 __Food preferences__  
 
-[Diet restrictions](http://doodle.com/zravkwkwznny93nn) We'll cater breakfast and lunch at GitHub so please let us know if you've got any restrictions or preferences. If something's not on that list, drop [@karthik](https://github.com/karthik) an email.
+[Diet restrictions](http://doodle.com/TBD) We'll cater breakfast and lunch (dinner on the 26th) at GitHub so please let us know if you've got any restrictions or preferences. If something's not on that list, drop [@karthik](https://github.com/karthik) an email.
 
 __Code of conduct__  
 
