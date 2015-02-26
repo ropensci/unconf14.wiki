@@ -30,7 +30,7 @@ Confirmed list of participants.
 * [Matt Davis](http://penandpants.com) (Synthicity) [@jiffyclub](https://github.com/jiffyclub)  
 * [Rob Story](http://wrobstory.github.io/) (DataPad)  [@wrobstory](https://github.com/wrobstory)
 * [Jay Mollica](https://github.com/jaymollica) (California Academy of Sciences)  
-* [Aaron Culich](https://github.com/aculich) (UC Berkeley) [@aculich]
+* [Aaron Culich](https://github.com/aculich) (UC Berkeley) [@aculich](https://github.com/aculich)
 
 **Remote participants**
 
